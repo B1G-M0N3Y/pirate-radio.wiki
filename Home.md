@@ -8,8 +8,8 @@ Thanks for coming to check out my site!
 Check out all my features
 ### [Redux State Shape](https://github.com/B1G-M0N3Y/pirate-radio/wiki/Redux-State-Shape)
 Pirate Radio's redux state shape
-### [Api Documentation]()
+### [Api Documentation](https://github.com/B1G-M0N3Y/pirate-radio/blob/main/API-docs-SoundCloud.md)
 Backend api docs
-### [Database schema]()
+### [Database schema](https://github.com/B1G-M0N3Y/pirate-radio/blob/main/soundcloud_dbdiagram.png)
 Schema for database
 
